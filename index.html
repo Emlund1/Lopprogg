@@ -579,7 +579,7 @@
             <label>Typ</label>
             <select id="newType">
               <option>Lugnt</option>
-              <option>Tröskel</option>
+              <option>Backe</option>
               <option>Intervall</option>
               <option>Lång</option>
             </select>
@@ -670,18 +670,6 @@
 // ---- DATA ----
 const STORAGE_KEY = 'lopprogram_v1';
 
-const defaultPass = [
-  { id:1, name:'Lätt inledning', type:'Lugnt',     dist:5,  target:35, done:false, log:null },
-  { id:2, name:'Lugn 7 km',      type:'Lugnt',     dist:7,  target:50, done:false, log:null },
-  { id:3, name:'Tröskelintervall 4×8 min', type:'Tröskel', dist:10, target:58, done:false, log:null },
-  { id:4, name:'Återhämtning',   type:'Lugnt',     dist:5,  target:36, done:false, log:null },
-  { id:5, name:'Lång runda',     type:'Lång',      dist:14, target:105,done:false, log:null },
-  { id:6, name:'Fartlek 30 min', type:'Intervall', dist:7,  target:42, done:false, log:null },
-  { id:7, name:'Lugn 8 km',      type:'Lugnt',     dist:8,  target:58, done:false, log:null },
-  { id:8, name:'5×1000 m intervall', type:'Intervall', dist:10, target:55, done:false, log:null },
-  { id:9, name:'Lugn nedtrappning', type:'Lugnt',  dist:6,  target:44, done:false, log:null },
-  { id:10,'name':'Lång avslutning', type:'Lång',   dist:18, target:135,done:false, log:null },
-];
 
 let passes = [];
 let currentId = null;
